@@ -1,5 +1,7 @@
 # ClinicCare — Clinic Appointment System
 
+**▶ Live Demo: [https://cliniccare-two.vercel.app](https://cliniccare-two.vercel.app)**
+
 A calm, deep-themed clinic appointment platform: patients browse doctors by
 specialty, pick a date and time slot for the next 14 days, and get an instant
 serial number. Admins manage the day's appointments from a dashboard.
