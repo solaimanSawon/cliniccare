@@ -8,7 +8,7 @@ const bcrypt = require('bcryptjs');
 const app = express();
 const PORT = process.env.PORT || 3000;
 const JWT_SECRET = process.env.JWT_SECRET || 'cliniccare-dev-secret';
-const DATA_FILE = process.env.DATA_FILE || path.join(__dirname, 'data.json');
+const DATA_FILE = process.env.DATA_FILE || (process.env.VERCEL ? '/tmp/data.json' : path.join(__dirname, 'data.json'));
 
 const SLOTS_A = ['10:00 AM', '10:30 AM', '11:00 AM', '11:30 AM', '12:00 PM', '12:30 PM'];
 const SLOTS_B = ['4:00 PM', '4:30 PM', '5:00 PM', '5:30 PM', '6:00 PM', '6:30 PM', '7:00 PM'];
@@ -246,4 +246,7 @@ app.use((req, res) => {
   res.sendFile(path.join(dist, 'index.html'));
 });
 
-app.listen(PORT, () => console.log(`ClinicCare চলছে: http://localhost:${PORT}`));
+if (require.main === module) {
+  app.listen(PORT, () => console.log(`ClinicCare চলছে: http://localhost:${PORT}`));
+}
+module.exports = app;
