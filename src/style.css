@@ -15,7 +15,7 @@ label { font-weight: 600; display: block; margin: 18px 0 8px; color: #a1a1aa; te
 .muted { color: #8e8e97; }
 .center { text-align: center; margin-top: 36px; }
 .empty { color: #71717a; padding: 28px 0; }
-.link { background: none; border: none; color: #9db4a8; font-weight: 600; font-size: 1rem; padding: 0; }
+.link { background: none; border: none; color: #8fc7a8; font-weight: 600; font-size: 1rem; padding: 0; }
 
 .nav {
   position: sticky; top: 0; z-index: 50; display: flex; align-items: center; gap: 30px;
@@ -23,7 +23,7 @@ label { font-weight: 600; display: block; margin: 18px 0 8px; color: #a1a1aa; te
   border-bottom: 1px solid #1f1f24; flex-wrap: wrap;
 }
 .logo { font-size: 1.6rem; font-weight: 700; color: #fafafa; letter-spacing: -1px; text-decoration: none; }
-.logo span { color: #9db4a8; }
+.logo span { color: #8fc7a8; }
 .nav nav { display: flex; gap: 26px; margin-left: auto; flex-wrap: wrap; }
 .nav nav button {
   background: none; border: none; color: #a1a1aa; font-size: 1rem; font-weight: 500; padding: 4px 0;
@@ -60,13 +60,13 @@ label { font-weight: 600; display: block; margin: 18px 0 8px; color: #a1a1aa; te
 .hero > * { position: relative; }
 .kicker {
   font-family: 'JetBrains Mono', monospace; font-size: .82rem; letter-spacing: .14em;
-  color: #9db4a8; margin: 0 0 20px;
+  color: #8fc7a8; margin: 0 0 20px;
 }
 .hero h1 {
   font-size: clamp(2.7rem, 6vw, 4.7rem); line-height: 1.08; margin: 0 0 24px;
   letter-spacing: -2px; color: #fafafa; font-weight: 700;
 }
-.hero h1 em { font-style: normal; color: #9db4a8; }
+.hero h1 em { font-style: normal; color: #8fc7a8; }
 .hero-sub { font-size: 1.22rem; color: #a1a1aa; max-width: 580px; line-height: 1.7; }
 .hero-cta { display: flex; gap: 14px; flex-wrap: wrap; margin: 38px 0 60px; }
 .hero-stats { display: flex; flex-wrap: wrap; border-top: 1px solid #26262c; max-width: 900px; }
@@ -94,11 +94,11 @@ label { font-weight: 600; display: block; margin: 18px 0 8px; color: #a1a1aa; te
 .specialty-card:hover { border-color: #45454f; transform: translateY(-4px); }
 .specialty-card h3 { margin: 0 0 8px; color: #fafafa; font-size: 1.25rem; }
 .specialty-card p { margin: 0 0 20px; color: #8e8e97; line-height: 1.55; }
-.specialty-card .mono { color: #9db4a8; font-size: .78rem; letter-spacing: .1em; }
+.specialty-card .mono { color: #8fc7a8; font-size: .78rem; letter-spacing: .1em; }
 
 .steps { display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 18px; }
 .step { background: #101013; border: 1px solid #26262c; border-radius: 12px; padding: 32px 28px; }
-.step-num { font-family: 'JetBrains Mono', monospace; color: #9db4a8; font-size: 1rem; }
+.step-num { font-family: 'JetBrains Mono', monospace; color: #8fc7a8; font-size: 1rem; }
 .step h3 { margin: 16px 0 10px; color: #fafafa; font-size: 1.3rem; }
 .step p { margin: 0; color: #8e8e97; line-height: 1.65; }
 
@@ -126,7 +126,7 @@ label { font-weight: 600; display: block; margin: 18px 0 8px; color: #a1a1aa; te
   display: flex; align-items: center; justify-content: center; font-size: 1.45rem; font-weight: 700;
 }
 .doctor-head h3 { margin: 0; color: #fafafa; font-size: 1.22rem; }
-.specialty { margin: 3px 0 0; color: #9db4a8; font-weight: 600; }
+.specialty { margin: 3px 0 0; color: #8fc7a8; font-weight: 600; }
 .rating { margin-left: auto; font-family: 'JetBrains Mono', monospace; color: #d4d4d8; font-size: .92rem; }
 .doctor-meta { list-style: none; margin: 0; padding: 0; display: grid; gap: 13px; }
 .doctor-meta li { color: #c9c9d1; display: flex; flex-direction: column; gap: 2px; }
@@ -165,7 +165,7 @@ td small { display: block; color: #71717a; margin-top: 2px; }
   padding: 5px 12px; border-radius: 999px; border: 1px solid #33333b; color: #a1a1aa;
   text-transform: uppercase; white-space: nowrap;
 }
-.st-booked { color: #c3d4ca; border-color: rgba(157,180,168,.5); }
+.st-booked { color: #c3d4ca; border-color: rgba(143,199,168,.5); }
 .st-completed { color: #d4d4d8; border-color: #55555f; }
 .st-cancelled, .st-no-show { color: #8a6d6d; border-color: #4a3535; }
 
@@ -229,7 +229,7 @@ td small { display: block; color: #71717a; margin-top: 2px; }
   transition: all .2s ease;
 }
 .slot:hover:not(:disabled) { border-color: #55555f; color: #fff; }
-.slot.active { background: #9db4a8; border-color: #9db4a8; color: #0a0a0b; font-weight: 700; }
+.slot.active { background: #8fc7a8; border-color: #8fc7a8; color: #0a0a0b; font-weight: 700; }
 .slot:disabled { opacity: .32; cursor: not-allowed; text-decoration: line-through; }
 
 .toast {
